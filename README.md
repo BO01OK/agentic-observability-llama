@@ -6,8 +6,8 @@
 ## Why This Saves You Money
 
 Without Guardrail: $500 / FAILURE
-With Guardrail: $4.20 / SUCCESS
-Saved: $495.80 per failure
+With Guardrail: 250$ / SUCCESS
+Saved: 250$ per failure
 
 【entity-GitHub¦canonical_name=GitHub】: https://github.com/BO01OK/agentic-observability-llama
 Support: https://paypal.me/MahmoudMohamed730643
